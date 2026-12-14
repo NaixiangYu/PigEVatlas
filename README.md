@@ -1,7 +1,7 @@
 # PigEVatlas
 
 Conserved and Tissue-Specific RNA and Protein Cargos of Small Extracellular Vesicles From 120 Tissue Sites Across 34 Organs in a Single Pig  
-DOI: [10.1002/jev2.70374](https://doi.org/10.1002/jev2.70374) · IF: 21.7 · Q1
+DOI: [10.1002/jev2.70374]
 
 ## Contents
 
