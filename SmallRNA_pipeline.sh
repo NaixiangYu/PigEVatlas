@@ -1,4 +1,8 @@
 #!/bin/bash
+# Modified from exceRpt v5.0.0 (original project by The exceRpt authors)
+# Modified in 2025 for Sus scrofa (Sscrofa11.1.109) analysis.
+# This file is licensed under the GNU General Public License v3.0.
+
 #PBS -N exeRpt
 #PBS -l nodes=1:ppn=5,mem=12gb
 #PBS -e /home/DIP2_EVs/qsublog/yunaixiang
